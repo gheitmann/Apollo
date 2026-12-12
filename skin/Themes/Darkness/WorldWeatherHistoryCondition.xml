@@ -13,7 +13,7 @@
 			<posY>165</posY>
 			<width>750</width>
 			<label>#WorldWeather.Location #WorldWeather.LocationDescription</label>
-			<font>font18bold</font>
+			<font>font18</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)</visible>
 		</control>
 		<control>
@@ -103,7 +103,7 @@
 			<width>262</width>
 			<align>center</align>
 			<label>#WorldWeather.HistoryYear0MinTemperature / #WorldWeather.HistoryYear0MaxTemperature</label>
-			<font>font8</font>
+			<font>font9</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)+!string.equals(#WorldWeather.HistoryYear0Date, )</visible>
 		</control>
 		<control>
@@ -116,7 +116,7 @@
 			<width>262</width>
 			<align>center</align>
 			<label>#WorldWeather.HistoryYear0MinWindSpeed / #WorldWeather.HistoryYear0MaxWindSpeed</label>
-			<font>font8</font>
+			<font>font9</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)+!string.equals(#WorldWeather.HistoryYear0Date, )</visible>
 		</control>
 		<control>
@@ -129,7 +129,7 @@
 			<width>262</width>
 			<align>center</align>
 			<label>#WorldWeather.HistoryYear0MinPressure / #WorldWeather.HistoryYear0MaxPressure</label>
-			<font>font8</font>
+			<font>font9</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)+!string.equals(#WorldWeather.HistoryYear0Date, )</visible>
 		</control>
 		<control>
@@ -142,7 +142,7 @@
 			<width>262</width>
 			<align>center</align>
 			<label>#WorldWeather.HistoryYear0Precipitation</label>
-			<font>font8</font>
+			<font>font9</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)+!string.equals(#WorldWeather.HistoryYear0Date, )</visible>
 		</control>
 
@@ -207,7 +207,7 @@
 			<width>262</width>
 			<align>center</align>
 			<label>#WorldWeather.HistoryYear1MinTemperature / #WorldWeather.HistoryYear1MaxTemperature</label>
-			<font>font8</font>
+			<font>font9</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)+!string.equals(#WorldWeather.HistoryYear1Date, )</visible>
 		</control>
 		<control>
@@ -220,7 +220,7 @@
 			<width>262</width>
 			<align>center</align>
 			<label>#WorldWeather.HistoryYear1MinWindSpeed / #WorldWeather.HistoryYear1MaxWindSpeed</label>
-			<font>font8</font>
+			<font>font9</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)+!string.equals(#WorldWeather.HistoryYear1Date, )</visible>
 		</control>
 		<control>
@@ -233,7 +233,7 @@
 			<width>262</width>
 			<align>center</align>
 			<label>#WorldWeather.HistoryYear1MinPressure / #WorldWeather.HistoryYear1MaxPressure</label>
-			<font>font8</font>
+			<font>font9</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)+!string.equals(#WorldWeather.HistoryYear1Date, )</visible>
 		</control>
 		<control>
@@ -246,7 +246,7 @@
 			<width>262</width>
 			<align>center</align>
 			<label>#WorldWeather.HistoryYear1Precipitation</label>
-			<font>font8</font>
+			<font>font9</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)+!string.equals(#WorldWeather.HistoryYear1Date, )</visible>
 		</control>
 
@@ -311,7 +311,7 @@
 			<width>262</width>
 			<align>center</align>
 			<label>#WorldWeather.HistoryYear2MinTemperature / #WorldWeather.HistoryYear2MaxTemperature</label>
-			<font>font8</font>
+			<font>font9</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)+!string.equals(#WorldWeather.HistoryYear2Date, )</visible>
 		</control>
 		<control>
@@ -324,7 +324,7 @@
 			<width>262</width>
 			<align>center</align>
 			<label>#WorldWeather.HistoryYear2MinWindSpeed / #WorldWeather.HistoryYear2MaxWindSpeed</label>
-			<font>font8</font>
+			<font>font9</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)+!string.equals(#WorldWeather.HistoryYear2Date, )</visible>
 		</control>
 		<control>
@@ -337,7 +337,7 @@
 			<width>262</width>
 			<align>center</align>
 			<label>#WorldWeather.HistoryYear2MinPressure / #WorldWeather.HistoryYear2MaxPressure</label>
-			<font>font8</font>
+			<font>font9</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)+!string.equals(#WorldWeather.HistoryYear2Date, )</visible>
 		</control>
 		<control>
@@ -350,7 +350,7 @@
 			<width>262</width>
 			<align>center</align>
 			<label>#WorldWeather.HistoryYear2Precipitation</label>
-			<font>font8</font>
+			<font>font9</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)+!string.equals(#WorldWeather.HistoryYear2Date, )</visible>
 		</control>
 
@@ -415,7 +415,7 @@
 			<width>262</width>
 			<align>center</align>
 			<label>#WorldWeather.HistoryYear3MinTemperature / #WorldWeather.HistoryYear3MaxTemperature</label>
-			<font>font8</font>
+			<font>font9</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)+!string.equals(#WorldWeather.HistoryYear3Date, )</visible>
 		</control>
 		<control>
@@ -428,7 +428,7 @@
 			<width>262</width>
 			<align>center</align>
 			<label>#WorldWeather.HistoryYear3MinWindSpeed / #WorldWeather.HistoryYear3MaxWindSpeed</label>
-			<font>font8</font>
+			<font>font9</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)+!string.equals(#WorldWeather.HistoryYear3Date, )</visible>
 		</control>
 		<control>
@@ -441,7 +441,7 @@
 			<width>262</width>
 			<align>center</align>
 			<label>#WorldWeather.HistoryYear3MinPressure / #WorldWeather.HistoryYear3MaxPressure</label>
-			<font>font8</font>
+			<font>font9</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)+!string.equals(#WorldWeather.HistoryYear3Date, )</visible>
 		</control>
 		<control>
@@ -454,7 +454,7 @@
 			<width>262</width>
 			<align>center</align>
 			<label>#WorldWeather.HistoryYear3Precipitation</label>
-			<font>font8</font>
+			<font>font9</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)+!string.equals(#WorldWeather.HistoryYear3Date, )</visible>
 		</control>
 
@@ -519,7 +519,7 @@
 			<width>262</width>
 			<align>center</align>
 			<label>#WorldWeather.HistoryYear4MinTemperature / #WorldWeather.HistoryYear4MaxTemperature</label>
-			<font>font8</font>
+			<font>font9</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)+!string.equals(#WorldWeather.HistoryYear4Date, )</visible>
 		</control>
 		<control>
@@ -532,7 +532,7 @@
 			<width>262</width>
 			<align>center</align>
 			<label>#WorldWeather.HistoryYear4MinWindSpeed / #WorldWeather.HistoryYear4MaxWindSpeed</label>
-			<font>font8</font>
+			<font>font9</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)+!string.equals(#WorldWeather.HistoryYear4Date, )</visible>
 		</control>
 		<control>
@@ -545,7 +545,7 @@
 			<width>262</width>
 			<align>center</align>
 			<label>#WorldWeather.HistoryYear4MinPressure / #WorldWeather.HistoryYear4MaxPressure</label>
-			<font>font8</font>
+			<font>font9</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)+!string.equals(#WorldWeather.HistoryYear4Date, )</visible>
 		</control>
 		<control>
@@ -558,7 +558,7 @@
 			<width>262</width>
 			<align>center</align>
 			<label>#WorldWeather.HistoryYear4Precipitation</label>
-			<font>font8</font>
+			<font>font9</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)+!string.equals(#WorldWeather.HistoryYear4Date, )</visible>
 		</control>
 
@@ -572,7 +572,7 @@
 			<width>1140</width>
 			<label>This feature isn't enabled.</label>
 			<align>center</align>
-			<font>font16bold</font>
+			<font>font16</font>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,History)+string.equals(#WorldWeather.HistoryYearCount, )</visible>
 		</control>
 
