@@ -1,4 +1,13 @@
-# ALPHA3 installer correction — 28 October 2026
+# Validation
+
+## Plugin-layout migration 1.2.1.0 - 24 December 2026
+
+- 399 missing plugin payload files copied into `skin/` from 40 plugin packages; existing Apollo layouts were not replaced. 94 pre-existing layouts that differ from the plugin copies stay as they are (79 different, 4 binary, 9 controls-superset, 2 stubs-only).
+- `movingpictures.xml` and `TVSeries.xml` received the plugins' invisible compatibility stub controls only.
+- Rebuilt `Apollo-1.2.1.0-MP139.mpe1` (2,513 payload files, indexed with MpeCore). Check: 0 duplicate destinations, 1 NeverOverwrite (`SkinSettings.xml`), 131 added XML files parse, 1 unresolved import (`TVSeries.ArtworkChooser.xml` -> `common.overlay.xml`, which Apollo does not carry; no runtime skin error).
+- Standalone package install into the portable x64 and x86 clients, then P4 sweep: 56/56 plugin windows open on both, 0 skin errors. Six plugins log missing control ids from Apollo's older layouts: BingImage (`BingImage.xml` 5-7), FritzBox (`FritzManager.xml` 4711), MovingPictures (`movingpictures.xml` 12), MP-TVSeries (`TVSeries.xml` 66, 67, 526), MPEIPlugin (`myextensions2.xml` 10, 11), ShowTimes (`ShowTimesGUI.xml` 51-53, 55, 56). Their packages keep their own layouts until the Apollo layouts define those controls.
+
+# ALPHA3 installer correction - 28 October 2026
 
 The ALPHA2 report showing MediaPortal 0.0.0.0 was traced to the private
 launcher: CompatibilityManager derives AppVersion from the entry EXE, whose

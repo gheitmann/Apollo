@@ -4,18 +4,31 @@ An original-design compatibility update of Apollo 1.1.0.0 by Wizard123 and YSMP.
 The 1080p tile interface, artwork and existing themes are preserved. No new images
 or redesign are included. The source package was released on 15 March 2016.
 
-## ALPHA3 candidate
+## 1.2.1.0
 
-[Download the single-file setup and checksums](https://github.com/gheitmann/Apollo/releases/tag/v1.1.0-alpha.3).
+[Download the skin package and checksum](https://github.com/gheitmann/Apollo/releases/tag/v1.2.1.0).
 
-Use `dist/Apollo-Setup-ALPHA3.exe` with an installed **MediaPortal** client.
-Close MediaPortal first. Setup selects the installed client or asks for its folder.
-The optional `--mediaportal "C:\path\to\client"` argument selects a custom path.
-`--verify` performs preparation, binding and native package dependency checks without installing anything.
+Install `dist/Apollo-1.2.1.0-MP139.mpe1` with MediaPortal Extension Installer.
+Close MediaPortal first. The package installs the Apollo skin plus the
+`ApolloPlugin.dll` process plugin. The earlier single-file setup remains
+available at [v1.1.0-alpha.3](https://github.com/gheitmann/Apollo/releases/tag/v1.1.0-alpha.3).
+Source is maintained at https://github.com/gheitmann/Apollo.
 
-The native package `dist/Apollo-MP139-x86-ALPHA3.mpe1` is also available for
-MediaPortal Extension Installer users. Source is maintained at https://github.com/gheitmann/Apollo.
-Builds remain experimental until the documented local smoke test is complete.
+### 1.2.1.0 changes
+
+- Adopted 399 missing plugin layouts and media from the plugin packages into
+  `skin/` (VeraControl, MyPipes, Frustration, ClickfinderProgramGuide, MyFilms,
+  MySports, MyHexxagon, MyVideoImporter, MP-TVSeries, Trakt, MovingPictures and
+  further plugins). Existing Apollo layouts are kept unchanged.
+- Appended the plugins' invisible compatibility stub controls to
+  `movingpictures.xml` and `TVSeries.xml`; the rest of both layouts is unchanged.
+- Package 1.2.1.0 ships 2,513 payload files. Sweep on both portable 1.39 clients:
+  56/56 plugin windows open, 0 skin errors. Six plugins still look up controls
+  that Apollo's older layouts do not define (BingImage, FritzBox, MovingPictures,
+  MP-TVSeries, MPEIPlugin, ShowTimes); their packages keep their own layouts
+  until the Apollo layouts are updated.
+
+## Installer (ALPHA3, unchanged)
 
 The setup embeds all skin files and its launcher in one EXE. Its presentation
 adapter works on a private copy of the installed MPE assembly; no MediaPortal

@@ -1,6 +1,12 @@
 # Changelog
 
-## 1.1.0.3 — ALPHA3
+## 1.2.1.0 - 24 December 2026
+
+- Adopt 399 missing plugin layouts and media from the plugin packages into `skin/`; existing Apollo layouts stay unchanged.
+- Append the plugins' invisible compatibility stub controls to `movingpictures.xml` and `TVSeries.xml`.
+- Package 1.2.1.0 (2,513 payload files, indexed with MpeCore). Sweep on both portable 1.39 clients: 56/56 plugin windows open, 0 skin errors; six plugins still log missing control ids from Apollo's older layouts (BingImage, FritzBox, MovingPictures, MP-TVSeries, MPEIPlugin, ShowTimes).
+
+## 1.1.0.3 - ALPHA3
 
 - Fix the private installer host reporting MediaPortal 0.0.0.0: initialize the process-local native compatibility context from the selected MediaPortal.exe assembly version. No registry or installed core binary changes.
 - Generate packaged ApolloPlugin compatibility metadata from the compiled DLL instead of copying the original 2016 attributes.
