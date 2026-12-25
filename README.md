@@ -4,6 +4,27 @@ An original-design compatibility update of Apollo 1.1.0.0 by Wizard123 and YSMP.
 The 1080p tile interface, artwork and existing themes are preserved. No new images
 or redesign are included. The source package was released on 15 March 2016.
 
+## 1.2.5.0
+
+[Download the skin package and checksum](https://github.com/gheitmann/Apollo/releases/tag/v1.2.5.0).
+
+Install `dist/Apollo-1.2.5.0-MP139.mpe1` with MediaPortal Extension Installer.
+Close MediaPortal first. The package installs the Apollo skin plus the
+`ApolloPlugin.dll` process plugin. The earlier single-file setup remains
+available at [v1.1.0-alpha.3](https://github.com/gheitmann/Apollo/releases/tag/v1.1.0-alpha.3).
+Source is maintained at https://github.com/gheitmann/Apollo.
+
+### 1.2.5.0 changes
+
+- The Darkness theme layout `skin/Themes/Darkness/movingpictures.xml` carries
+  the invisible MovingPictures compatibility stub controls (ids 12 loadingImage,
+  19 searchButton, 20 scanNewMoviesButton) that the plugin layout defines; the
+  root `movingpictures.xml` already had them. MovingPictures no longer logs
+  missing control ids for Apollo.
+- Package 1.2.5.0 ships the same 2,513 payload files as 1.2.4.0. Sweep after
+  standalone install into both portable 1.39 clients: MovingPictures window
+  96742 opens on x64 and x86, 0 missing controls, 0 skin errors.
+
 ## 1.2.4.0
 
 [Download the skin package and checksum](https://github.com/gheitmann/Apollo/releases/tag/v1.2.4.0).

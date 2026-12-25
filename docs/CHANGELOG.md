@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.5.0 - 25 December 2026
+
+- Add the invisible MovingPictures compatibility stub controls (ids 12 loadingImage, 19 searchButton, 20 scanNewMoviesButton) to the Darkness theme layout `skin/Themes/Darkness/movingpictures.xml`, taken from the MovingPictures plugin's own Apollo layout; MovingPictures no longer logs missing control ids.
+- Package 1.2.5.0 (2,513 payload files). Sweep after standalone install into both portable 1.39 clients: MovingPictures window 96742 opens on x64 and x86, 0 missing controls, 0 skin errors.
+
 ## 1.2.4.0 - 25 December 2026
 
 - Add the invisible MPEIPlugin compatibility stub controls (ids 10 Show Only Stable, 11 Show Only Compatible, 3 Restore Defaults) to `skin/myextensions2.xml`, `skin/myextensions2settings.xml` and the Darkness theme copies; MPEIPlugin no longer logs missing control ids.
