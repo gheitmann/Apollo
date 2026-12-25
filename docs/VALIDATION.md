@@ -1,9 +1,9 @@
 # Validation
 
-## FritzBox layout fix 1.2.3.0 - 25 December 2026
+## FritzBox layout fix 1.2.4.0 - 25 December 2026
 
 - `skin/FritzManager.xml` gained the FritzBox Feed label control (id 4711, property `headerLabel`) from the FritzBox plugin's Apollo layout; the rest of the layout is unchanged.
-- Rebuilt `Apollo-1.2.3.0-MP139.mpe1` (2,513 payload files, indexed with MpeCore). Check: 0 duplicate destinations, 1 NeverOverwrite (`SkinSettings.xml`), 131 added XML files parse, 1 unresolved import (`TVSeries.ArtworkChooser.xml` -> `common.overlay.xml`; no runtime skin error).
+- Rebuilt `Apollo-1.2.4.0-MP139.mpe1` (2,513 payload files, indexed with MpeCore). Check: 0 duplicate destinations, 1 NeverOverwrite (`SkinSettings.xml`), 131 added XML files parse, 1 unresolved import (`TVSeries.ArtworkChooser.xml` -> `common.overlay.xml`; no runtime skin error).
 - Standalone install into the portable x64 and x86 clients. P4 sweep: FritzBox window 464554871 opens on both, 0 missing controls, 0 skin errors.
 
 ## MP-TVSeries layout fix 1.2.2.0 - 25 December 2026

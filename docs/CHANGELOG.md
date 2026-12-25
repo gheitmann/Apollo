@@ -1,6 +1,11 @@
 # Changelog
 
-## 1.2.3.0 - 25 December 2026
+## 1.2.4.0 - 25 December 2026
+
+- Add the invisible MPEIPlugin compatibility stub controls (ids 10 Show Only Stable, 11 Show Only Compatible, 3 Restore Defaults) to `skin/myextensions2.xml`, `skin/myextensions2settings.xml` and the Darkness theme copies; MPEIPlugin no longer logs missing control ids.
+- Package 1.2.4.0 (2,513 payload files). Sweep after standalone install into both portable 1.39 clients: MPEIPlugin window 801 opens on x64 and x86, 0 missing controls, 0 skin errors; three plugins still log missing control ids (BingImage, MovingPictures, ShowTimes).
+
+## 1.2.4.0 - 25 December 2026
 
 - Add the FritzBox Feed label control (id 4711, property `headerLabel`) to `skin/FritzManager.xml`, taken from the FritzBox plugin's own Apollo layout; FritzBox no longer logs a missing control id.
 - Package 1.2.3.0 (2,513 payload files, indexed with MpeCore). Sweep after standalone install into both portable 1.39 clients: FritzBox window 464554871 opens on x64 and x86, 0 missing controls, 0 skin errors; four plugins still log missing control ids from Apollo's older layouts (BingImage, MovingPictures, MPEIPlugin, ShowTimes).
