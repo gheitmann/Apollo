@@ -228,5 +228,64 @@
       <posY>0</posY>
       <visible>no</visible>
     </control>
+      <control>
+      <description>legacy poster border</description>
+      <type>image</type>
+      <id>23</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+      <height>1</height>
+      <texture>-</texture>
+      <visible>no</visible>
+    </control>
+      <control>
+      <description>legacy ShowTimes button</description>
+      <type>button</type>
+      <id>40</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+      <height>1</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <visible>no</visible>
+    </control>
+      <control>
+      <description>legacy Play Trailer button</description>
+      <type>button</type>
+      <id>41</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+      <height>1</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <visible>no</visible>
+    </control>
+      <control>
+      <description>legacy Next Movie button</description>
+      <type>button</type>
+      <id>42</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+      <height>1</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <visible>no</visible>
+    </control>
+      <control>
+      <description>legacy Previous Movie button</description>
+      <type>button</type>
+      <id>43</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+      <height>1</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <visible>no</visible>
+    </control>
   </controls>
 </window>
