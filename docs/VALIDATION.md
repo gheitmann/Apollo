@@ -1,5 +1,11 @@
 # Validation
 
+## MP-TVSeries layout fix 1.2.2.0 - 25 December 2026
+
+- Apollo loads the Darkness theme variant `Themes/Darkness/TVSeries.xml`, which was a pre-stub copy without the plugin's compatibility controls. The three invisible stub controls (`m_Logos_Image`, `m_Episode_Image`, `loadingImage`) were copied from `skin/TVSeries.xml` into the theme file; the design is unchanged.
+- Rebuilt `Apollo-1.2.2.0-MP139.mpe1` (2,513 payload files, indexed with MpeCore). Check: 0 duplicate destinations, 1 NeverOverwrite (`SkinSettings.xml`), 1 unresolved import (`TVSeries.ArtworkChooser.xml` -> `common.overlay.xml`; no runtime skin error).
+- Standalone install into the portable x64 and x86 clients. P4 sweep: MP-TVSeries window 9811 opens on both, 0 missing controls, 0 skin errors. Full sweep: x64 53/56 windows (the three pre-existing sweep failures MultiShortcut, MyMenu, Xtreme), x86 56/56, 0 skin errors; five plugins still log missing control ids (BingImage, FritzBox, MovingPictures, MPEIPlugin, ShowTimes).
+
 ## Plugin-layout migration 1.2.1.0 - 24 December 2026
 
 - 399 missing plugin payload files copied into `skin/` from 40 plugin packages; existing Apollo layouts were not replaced. 94 pre-existing layouts that differ from the plugin copies stay as they are (79 different, 4 binary, 9 controls-superset, 2 stubs-only).

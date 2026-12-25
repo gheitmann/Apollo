@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.2.0 - 25 December 2026
+
+- Add the MP-TVSeries compatibility stub controls (`m_Logos_Image`, `m_Episode_Image`, `loadingImage`) to the Darkness theme layout `Themes/Darkness/TVSeries.xml`; MP-TVSeries no longer logs missing control ids.
+- Package 1.2.2.0 (2,513 payload files, indexed with MpeCore). Sweep on both portable 1.39 clients: x64 53/56, x86 56/56 plugin windows open (MultiShortcut, MyMenu, Xtreme are the pre-existing x64 sweep failures), 0 skin errors; five plugins still log missing control ids from Apollo's older layouts (BingImage, FritzBox, MovingPictures, MPEIPlugin, ShowTimes).
+
 ## 1.2.1.0 - 24 December 2026
 
 - Adopt 399 missing plugin layouts and media from the plugin packages into `skin/`; existing Apollo layouts stay unchanged.

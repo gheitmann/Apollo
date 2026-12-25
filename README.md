@@ -4,15 +4,28 @@ An original-design compatibility update of Apollo 1.1.0.0 by Wizard123 and YSMP.
 The 1080p tile interface, artwork and existing themes are preserved. No new images
 or redesign are included. The source package was released on 15 March 2016.
 
-## 1.2.1.0
+## 1.2.2.0
 
-[Download the skin package and checksum](https://github.com/gheitmann/Apollo/releases/tag/v1.2.1.0).
+[Download the skin package and checksum](https://github.com/gheitmann/Apollo/releases/tag/v1.2.2.0).
 
-Install `dist/Apollo-1.2.1.0-MP139.mpe1` with MediaPortal Extension Installer.
+Install `dist/Apollo-1.2.2.0-MP139.mpe1` with MediaPortal Extension Installer.
 Close MediaPortal first. The package installs the Apollo skin plus the
 `ApolloPlugin.dll` process plugin. The earlier single-file setup remains
 available at [v1.1.0-alpha.3](https://github.com/gheitmann/Apollo/releases/tag/v1.1.0-alpha.3).
 Source is maintained at https://github.com/gheitmann/Apollo.
+
+### 1.2.2.0 changes
+
+- The Darkness theme layout `skin/Themes/Darkness/TVSeries.xml` now carries the
+  MP-TVSeries compatibility stub controls (`m_Logos_Image`, `m_Episode_Image`,
+  `loadingImage`) that the plugin layout defines; the rest of the theme layout is
+  unchanged. MP-TVSeries no longer logs missing control ids for Apollo.
+- Package 1.2.2.0 ships the same 2,513 payload files as 1.2.1.0. Sweep on both
+  portable 1.39 clients: x64 53/56 and x86 56/56 plugin windows open (the three
+  pre-existing sweep failures MultiShortcut, MyMenu, Xtreme), 0 skin errors. Five
+  plugins still look up controls that Apollo's older layouts do not define
+  (BingImage, FritzBox, MovingPictures, MPEIPlugin, ShowTimes); their packages keep
+  their own layouts until the Apollo layouts are updated.
 
 ### 1.2.1.0 changes
 
