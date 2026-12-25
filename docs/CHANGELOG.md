@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.3.0 - 25 December 2026
+
+- Add the FritzBox Feed label control (id 4711, property `headerLabel`) to `skin/FritzManager.xml`, taken from the FritzBox plugin's own Apollo layout; FritzBox no longer logs a missing control id.
+- Package 1.2.3.0 (2,513 payload files, indexed with MpeCore). Sweep after standalone install into both portable 1.39 clients: FritzBox window 464554871 opens on x64 and x86, 0 missing controls, 0 skin errors; four plugins still log missing control ids from Apollo's older layouts (BingImage, MovingPictures, MPEIPlugin, ShowTimes).
+
 ## 1.2.2.0 - 25 December 2026
 
 - Add the MP-TVSeries compatibility stub controls (`m_Logos_Image`, `m_Episode_Image`, `loadingImage`) to the Darkness theme layout `Themes/Darkness/TVSeries.xml`; MP-TVSeries no longer logs missing control ids.

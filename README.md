@@ -4,6 +4,29 @@ An original-design compatibility update of Apollo 1.1.0.0 by Wizard123 and YSMP.
 The 1080p tile interface, artwork and existing themes are preserved. No new images
 or redesign are included. The source package was released on 15 March 2016.
 
+## 1.2.3.0
+
+[Download the skin package and checksum](https://github.com/gheitmann/Apollo/releases/tag/v1.2.3.0).
+
+Install `dist/Apollo-1.2.3.0-MP139.mpe1` with MediaPortal Extension Installer.
+Close MediaPortal first. The package installs the Apollo skin plus the
+`ApolloPlugin.dll` process plugin. The earlier single-file setup remains
+available at [v1.1.0-alpha.3](https://github.com/gheitmann/Apollo/releases/tag/v1.1.0-alpha.3).
+Source is maintained at https://github.com/gheitmann/Apollo.
+
+### 1.2.3.0 changes
+
+- `skin/FritzManager.xml` now carries the FritzBox Feed label control (id 4711,
+  property `headerLabel`) that the FritzBox plugin layout defines; the rest of
+  the layout is unchanged. FritzBox no longer logs a missing control id for
+  Apollo.
+- Package 1.2.3.0 ships the same 2,513 payload files as 1.2.2.0. Sweep after
+  standalone install into both portable 1.39 clients: FritzBox window 464554871
+  opens on x64 and x86, 0 missing controls, 0 skin errors. Four plugins still
+  look up controls that Apollo's older layouts do not define (BingImage,
+  MovingPictures, MPEIPlugin, ShowTimes); their packages keep their own layouts
+  until the Apollo layouts are updated.
+
 ## 1.2.2.0
 
 [Download the skin package and checksum](https://github.com/gheitmann/Apollo/releases/tag/v1.2.2.0).
