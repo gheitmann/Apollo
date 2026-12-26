@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.11.0 - 26 December 2026
+
+- `myEmulators.xml` uses the shipped `hbar1white.png`; the missing `music_logo.png` reference in `myLyrics.xml` (root and Darkness theme) is commented out.
+- Added the five hidden menu textures required by `MyVideoImporter.hiddenmenu.xml`.
+- Package 1.2.11.0 (2,518 payload files) rebuilt; x64 verification in the portable client: MyEmulators (7973), MyLyrics (90478), MyFilms (7986), MyVideoImporter windows open with 0 missing textures, 0 missing controls, 0 skin errors.
+
 ## 1.2.5.0 - 25 December 2026
 
 - Add the invisible MovingPictures compatibility stub controls (ids 12 loadingImage, 19 searchButton, 20 scanNewMoviesButton) to the Darkness theme layout `skin/Themes/Darkness/movingpictures.xml`, taken from the MovingPictures plugin's own Apollo layout; MovingPictures no longer logs missing control ids.

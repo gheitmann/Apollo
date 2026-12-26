@@ -50,7 +50,7 @@
         <type>image</type>
         <description>Divider image</description>
         <id>999</id>
-        <texture>hbar1.png</texture>
+        <texture>hbar1white.png</texture>
         <keepaspectratio>yes</keepaspectratio>
       </control>
       <control>

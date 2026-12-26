@@ -1207,6 +1207,8 @@
       <font>font13</font>
       <align>right</align>
     </control>
+    <!-- Disabled: music_logo.png was never part of the Apollo artwork and the
+         control sits in the NOT USED block.
     <control>
       <type>image</type>
       <description>title image</description>
@@ -1215,6 +1217,7 @@
       <posY>38</posY>
       <texture flipY="true" diffuse="Thumb_Mask.png">music_logo.png</texture>      
     </control>
+    -->
     <control>
       <type>image</type>
       <description>album art image Frame</description>
