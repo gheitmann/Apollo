@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.15.0 - 27 December 2026
+
+- `MyFilms.xml`: added the `<settings><skininterfaceversion>` header (1.0) MyFilms reads on window load; the "skin files should be updated" dialog no longer appears on Apollo.
+- Package 1.2.15.0 rebuilt with the replaced layout member.
+
 ## 1.2.14.0 - 27 December 2026
 
 - `ClickfinderProgramGuideCategories.xml`: the `#CategorieGroup` label is only visible while the property has a value; the layout no longer prints the literal property name.

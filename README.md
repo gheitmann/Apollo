@@ -224,3 +224,9 @@ Package 1.2.13.0 rebuilt with the replaced layout members; bytes otherwise ident
 The categories layout printed the literal `#CategorieGroup` when the plugin had not set the property yet (Highlights and preview states). `ClickfinderProgramGuideCategories.xml` now shows the `#CategorieGroup` label only when the property has a value (`string.equals(#CategorieGroup)`).
 
 Package 1.2.14.0 rebuilt with the replaced layout member; bytes otherwise identical to the previous package. Portable x64 verification: ClickfinderProgramGuide Highlights window opens on Apollo with seeded highlights (HERMES_CPG_TIPP, HERMES_CPG_HIGHLIGHT), no unresolved property tokens, 0 missing textures, 0 missing controls, 0 skin errors.
+
+## MyFilms skin interface version header (1.2.15.0)
+
+MyFilms reads `<controls><settings><skininterfaceversion>` from the skin's `MyFilms.xml` and shows a version dialog when the block is missing. `skin/MyFilms.xml` now carries the same header as the other 1.39 skins (major 1, minor 0), so the plugin starts without the dialog.
+
+Package 1.2.15.0 rebuilt with the replaced layout member; bytes otherwise identical to the previous package. Portable x64 verification: MyFilms window 7986 opens on Apollo with 0 missing textures, 0 missing controls, 0 skin errors and no version dialog.
