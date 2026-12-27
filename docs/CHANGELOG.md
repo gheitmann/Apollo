@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.2.20.0 - 27 December 2026
+
+- `MyFilms.xml`: further spacing of the Film/Trailer status labels and counts; clean fullscreen screenshots without overlapping dialogs.
+
+## 1.2.19.0 - 27 December 2026
+
+- `MyFilms.xml`: inset list text from the poster thumbnail.
+
+
 ## 1.2.18.0 - 27 December 2026
 
 - `MP-MyTorrents.xml`: the web hint labels (`On your phone, tablet`, `or laptop, open:`, `#MyTorrents.WebAddress`, `all the settings and more`) are hidden while the MyTorrents web page is switched off.
@@ -27,7 +36,7 @@
 
 ## 1.2.12.0 - 27 December 2026
 
-- `MailTip.xml`: the five footer buttons are wider, so the localized labels (`L�schen/Papierkorb`, `Alle l�schen`, `Anh�nge speichern`, `Synchronisieren`) are no longer clipped.
+- `MailTip.xml`: the five footer buttons are wider, so the localized labels (`Löschen/Papierkorb`, `Alle löschen`, `Anhänge speichern`, `Synchronisieren`) are no longer clipped.
 - Package 1.2.12.0 rebuilt with the replaced layout member; MailTip window 7970 verified in the portable x64 client (0 log errors, 0 missing controls, labels complete).
 
 ## 1.2.11.0 - 26 December 2026
@@ -70,7 +79,7 @@
 - Add x86/x64 zero-version regression checks and build-time metadata parity validation. Preserve all skin layouts and artwork.
 
 
-## 1.1.0.2 � ALPHA2
+## 1.1.0.2 — ALPHA2
 
 - Remove the dangling TV fullscreen overlay texture reference from an unused offscreen decoration. No replacement artwork or OSD layout changes.
 - Extend the regular local smoke test to populated EPG navigation and recorded-TV icon view.
@@ -79,7 +88,7 @@
 - Document confirmed x86-only dependencies in the reviewed AirPlayer, BrowseTheWeb and TVWishList packages instead of loading them into the local x64 client.
 
 
-## 1.1.0.1 — local ALPHA1 (from original 1.1.0.0)
+## 1.1.0.1 â€” local ALPHA1 (from original 1.1.0.0)
 
 - Target MediaPortal 1.39 x86 while preserving Apollo artwork, tiles and themes.
 - Rebuild Apollo support for configured paths, robust tile initialization and
