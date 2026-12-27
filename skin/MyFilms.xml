@@ -573,7 +573,7 @@
 			<type>image</type>
 			<id>1</id>
 			<!-- <posX>785</posX> -->
-			<posX>808</posX>
+			<posX>840</posX>
 			<posY>676</posY>
 			<width>20</width>
 			<height>20</height>
@@ -587,7 +587,7 @@
 			<description>Movie available Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>808</posX>
+			<posX>840</posX>
 			<posY>676</posY>
 			<width>20</width>
 			<height>20</height>
@@ -670,7 +670,7 @@
 			<id>1</id>
 			<posX>757</posX>
 			<!-- <posX>730</posX> -->
-			<posY>698</posY>
+			<posY>706</posY>
 			<width>80</width>
 			<label>Trailer:</label>
 			<font>font10</font>
@@ -681,9 +681,10 @@
 			<description>Trailer Count</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>737</posX>
-			<posY>698</posY>
-			<width>80</width>
+			<posX>690</posX>
+			<posY>706</posY>
+			<width>55</width>
+			<align>right</align>
 			<label>#myfilms.user.sourcetrailer.count</label>
 			<font>font10</font>
 			<textcolor>6FFFFFFF</textcolor>
@@ -694,8 +695,8 @@
 			<type>image</type>
 			<id>1</id>
 			<!-- <posX>785</posX> -->
-			<posX>808</posX>
-			<posY>697</posY>
+			<posX>840</posX>
+			<posY>705</posY>
 			<width>20</width>
 			<height>20</height>
 			<!-- <texture>MyFilms\led_frame_green.png</texture> -->
@@ -709,8 +710,8 @@
 			<description>Trailer available Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>808</posX>
-			<posY>697</posY>
+			<posX>840</posX>
+			<posY>705</posY>
 			<width>20</width>
 			<height>20</height>
 			<!-- <texture>MyFilms\led_frame_red.png</texture> -->
