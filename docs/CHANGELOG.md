@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.17.0 - 27 December 2026
+
+- `ShowTimesGUI.xml` and its three theme copies: the `#st_api_usage` label is hidden while the property is empty or `n/a`.
+- Package 1.2.17.0 rebuilt with the replaced layout members; ShowTimes window 7111992 verified in the portable x64 client with the cached fixture schedule.
+
 ## 1.2.15.0 - 27 December 2026
 
 - `MyFilms.xml`: added the `<settings><skininterfaceversion>` header (1.0) MyFilms reads on window load; the "skin files should be updated" dialog no longer appears on Apollo.

@@ -230,3 +230,9 @@ Package 1.2.14.0 rebuilt with the replaced layout member; bytes otherwise identi
 MyFilms reads `<controls><settings><skininterfaceversion>` from the skin's `MyFilms.xml` and shows a version dialog when the block is missing. `skin/MyFilms.xml` now carries the same header as the other 1.39 skins (major 1, minor 0), so the plugin starts without the dialog.
 
 Package 1.2.15.0 rebuilt with the replaced layout member; bytes otherwise identical to the previous package. Portable x64 verification: MyFilms window 7986 opens on Apollo with 0 missing textures, 0 missing controls, 0 skin errors and no version dialog.
+
+## ShowTimes: unavailable API usage label (1.2.17.0)
+
+ShowTimes writes the provider usage summary (`#st_api_usage`) when it can reach the usage endpoint; with an offline or rejected key the value is `n/a`. `ShowTimesGUI.xml` (root and the `Themes/Darkness`, `Themes/default`, `Themes/Fanart` copies) now shows the usage label only while the property is set and not `n/a`.
+
+Package 1.2.17.0 rebuilt with the replaced layout members; bytes otherwise identical to the previous package. Portable x64 verification: ShowTimes window 7111992 opens on Apollo with a cached fixture schedule (today and tomorrow, two movies), no `n/a` label, 0 missing textures, 0 missing controls, 0 skin errors.
