@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.13.0 - 27 December 2026
+
+- `HTPCInfo.xml`, `HTPCInfoOverview.xml`, `HTPCInfoGauges.xml`, `HTPCInfoDetails.xml`: sensor rows whose properties are `n/a` and empty TV device, TV client and optical drive rows are hidden by `string.equals()` visibility conditions.
+- Package 1.2.13.0 rebuilt with the replaced layout members; HTPCInfo window 7972 verified in the portable x64 client (real CPU/RAM/drive values, 0 log errors, 0 missing controls).
+
 ## 1.2.12.0 - 27 December 2026
 
 - `MailTip.xml`: the five footer buttons are wider, so the localized labels (`Löschen/Papierkorb`, `Alle löschen`, `Anhänge speichern`, `Synchronisieren`) are no longer clipped.

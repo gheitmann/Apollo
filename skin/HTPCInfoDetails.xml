@@ -40,7 +40,9 @@
         <font>font10</font>
         <textcolor>eaeaea</textcolor>
         <label>#HTPCInfo.TVDevice1Name (#HTPCInfo.TVDevice1Type), #HTPCInfo.TVDevice1Enabled on TVServer #HTPCInfo.TVServerIPAddress</label>
-      </control>
+      
+      <visible>string.equals(#HTPCInfo.TVDevice1Name)</visible>
+    </control>
       <control>
         <description>TV device Value</description>
         <type>label</type>
@@ -50,7 +52,9 @@
         <font>font10</font>
         <textcolor>eaeaea</textcolor>
         <label>#HTPCInfo.TVDevice2Name (#HTPCInfo.TVDevice2Type), #HTPCInfo.TVDevice2Enabled</label>
-      </control>
+      
+      <visible>string.equals(#HTPCInfo.TVDevice2Name)</visible>
+    </control>
       <control>
         <description>TV device Value</description>
         <type>label</type>
@@ -60,7 +64,9 @@
         <font>font10</font>
         <textcolor>eaeaea</textcolor>
         <label>#HTPCInfo.TVDevice3Name (#HTPCInfo.TVDevice3Type), #HTPCInfo.TVDevice3Enabled</label>
-      </control>
+      
+      <visible>string.equals(#HTPCInfo.TVDevice3Name)</visible>
+    </control>
       <!-- *** Drive Devices *** -->
       <control>
         <description>Drive Device Name</description>
@@ -81,7 +87,9 @@
         <font>font10</font>
         <textcolor>eaeaea</textcolor>
         <label>#HTPCInfo.Drive1Model, #HTPCInfo.TranslationDriveInterface #HTPCInfo.Drive1InterfaceType, #HTPCInfo.TranslationDriveType #HTPCInfo.Drive1Type, #HTPCInfo.Drive1PartitionCount #HTPCInfo.TranslationDrivePartition</label>
-      </control>
+      
+      <visible>string.equals(#HTPCInfo.Drive1Model)</visible>
+    </control>
       <control>
         <description>Drive Device Value</description>
         <type>label</type>
@@ -91,7 +99,9 @@
         <font>font10</font>
         <textcolor>eaeaea</textcolor>
         <label>#HTPCInfo.Drive2Model, #HTPCInfo.TranslationDriveInterface #HTPCInfo.Drive2InterfaceType, #HTPCInfo.TranslationDriveType #HTPCInfo.Drive2Type, #HTPCInfo.Drive2PartitionCount #HTPCInfo.TranslationDrivePartition</label>
-      </control>
+      
+      <visible>string.equals(#HTPCInfo.Drive2Model)</visible>
+    </control>
       <control>
         <description>Drive Device Value</description>
         <type>label</type>
@@ -101,7 +111,9 @@
         <font>font10</font>
         <textcolor>eaeaea</textcolor>
         <label>#HTPCInfo.Drive3Model, #HTPCInfo.TranslationDriveInterface #HTPCInfo.Drive3InterfaceType, #HTPCInfo.TranslationDriveType #HTPCInfo.Drive3Type, #HTPCInfo.Drive3PartitionCount #HTPCInfo.TranslationDrivePartition</label>
-      </control>
+      
+      <visible>string.equals(#HTPCInfo.Drive3Model)</visible>
+    </control>
       <control>
         <description>Drive Device Value</description>
         <type>label</type>
@@ -111,7 +123,9 @@
         <font>font10</font>
         <textcolor>eaeaea</textcolor>
         <label>#HTPCInfo.Drive4Model, #HTPCInfo.TranslationDriveInterface #HTPCInfo.Drive4InterfaceType, #HTPCInfo.TranslationDriveType #HTPCInfo.Drive4Type, #HTPCInfo.Drive4PartitionCount #HTPCInfo.TranslationDrivePartition</label>
-      </control>
+      
+      <visible>string.equals(#HTPCInfo.Drive4Model)</visible>
+    </control>
       <!-- *** Optical Drive *** -->
       <control>
         <description>Optical Drive Name</description>
@@ -122,7 +136,9 @@
         <label>#HTPCInfo.TranslationOpticalDriveDevice:</label>
         <font>font11</font>
         <textcolor>ffffffff</textcolor>
-      </control>
+      
+      <visible>string.equals(#HTPCInfo.OpticalDrive1Description)|string.equals(#HTPCInfo.OpticalDrive2Description)</visible>
+    </control>
       <control>
         <description>Optical Device Value</description>
         <type>label</type>
@@ -132,7 +148,9 @@
         <font>font10</font>
         <textcolor>eaeaea</textcolor>
         <label>#HTPCInfo.OpticalDrive1Description (#HTPCInfo.OpticalDrive1Type)</label>
-      </control>
+      
+      <visible>string.equals(#HTPCInfo.OpticalDrive1Description)</visible>
+    </control>
       <control>
         <description>Optical Device Value</description>
         <type>label</type>
@@ -142,7 +160,9 @@
         <font>font10</font>
         <textcolor>eaeaea</textcolor>
         <label>#HTPCInfo.OpticalDrive2Description (#HTPCInfo.OpticalDrive2Type)</label>
-      </control>
+      
+      <visible>string.equals(#HTPCInfo.OpticalDrive2Description)</visible>
+    </control>
       <!-- *** Clients *** -->
       <control>
         <description>Clients</description>
@@ -153,7 +173,9 @@
         <label>Clients</label>
         <font>font11</font>
         <textcolor>ffffffff</textcolor>
-      </control>
+      
+      <visible>string.equals(#HTPCInfo.TVClient1Name)|string.equals(#HTPCInfo.TVClient2Name)|string.equals(#HTPCInfo.TVClient3Name)</visible>
+    </control>
       <control>
         <description>Client Value</description>
         <type>label</type>
@@ -163,7 +185,9 @@
         <font>font10</font>
         <textcolor>eaeaea</textcolor>
         <label>#HTPCInfo.TVClient1Name (#HTPCInfo.TVClient1IPAddress), #HTPCInfo.TVClient1Stream (#HTPCInfo.TranslationActive: #HTPCInfo.TVClient1Active)</label>
-      </control>
+      
+      <visible>string.equals(#HTPCInfo.TVClient1Name)</visible>
+    </control>
       <control>
         <description>Client Value</description>
         <type>label</type>
@@ -173,7 +197,9 @@
         <font>font10</font>
         <textcolor>eaeaea</textcolor>
         <label>#HTPCInfo.TVClient2Name (#HTPCInfo.TVClient2IPAddress), #HTPCInfo.TVClient2Stream (#HTPCInfo.TranslationActive: #HTPCInfo.TVClient2Active)</label>
-      </control>
+      
+      <visible>string.equals(#HTPCInfo.TVClient2Name)</visible>
+    </control>
       <control>
         <description>Client Value</description>
         <type>label</type>
@@ -183,7 +209,9 @@
         <font>font10</font>
         <textcolor>eaeaea</textcolor>
         <label>#HTPCInfo.TVClient3Name (#HTPCInfo.TVClient3IPAddress), #HTPCInfo.TVClient3Stream (#HTPCInfo.TranslationActive: #HTPCInfo.TVClient3Active)</label>
-      </control>
+      
+      <visible>string.equals(#HTPCInfo.TVClient3Name)</visible>
+    </control>
     </control>
   </controls>
 </window>

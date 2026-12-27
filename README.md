@@ -212,3 +212,9 @@ Package 1.2.11.0 rebuilt with the replaced layout members and the five added tex
 The MailTip layout buttons were 180 px wide, so the localized labels (`Löschen/Papierkorb`, `Alle löschen`, `Anhänge speichern`, `Synchronisieren`) were clipped to about ten characters. The five footer buttons now use widths that fit their labels and keep their positions in the lower left row above the footer.
 
 Package 1.2.12.0 rebuilt with the replaced layout member; bytes otherwise identical to the previous package. Portable x64 verification: MailTip window 7970 opens on Apollo with 0 missing textures, 0 missing controls, 0 skin errors, and all five button labels render in full.
+
+## HTPCInfo: hide rows without data (1.2.13.0)
+
+HTPCInfo reports every sensor property as `n/a` when the machine has no sensor source, and its Details section printed its three TV device, three TV client and two optical drive rows even when those properties were empty. `HTPCInfo.xml`, `HTPCInfoOverview.xml`, `HTPCInfoGauges.xml` and `HTPCInfoDetails.xml` now bind those rows to their properties with `string.equals()` visibility conditions, so unavailable sensor and device rows are not drawn.
+
+Package 1.2.13.0 rebuilt with the replaced layout members; bytes otherwise identical to the previous package. Portable x64 verification: HTPCInfo window 7972 opens on Apollo with real CPU, memory, drive and uptime values, 0 missing textures, 0 missing controls, 0 skin errors; no `n/a` sensor lines.
