@@ -236,3 +236,9 @@ Package 1.2.15.0 rebuilt with the replaced layout member; bytes otherwise identi
 ShowTimes writes the provider usage summary (`#st_api_usage`) when it can reach the usage endpoint; with an offline or rejected key the value is `n/a`. `ShowTimesGUI.xml` (root and the `Themes/Darkness`, `Themes/default`, `Themes/Fanart` copies) now shows the usage label only while the property is set and not `n/a`.
 
 Package 1.2.17.0 rebuilt with the replaced layout members; bytes otherwise identical to the previous package. Portable x64 verification: ShowTimes window 7111992 opens on Apollo with a cached fixture schedule (today and tomorrow, two movies), no `n/a` label, 0 missing textures, 0 missing controls, 0 skin errors.
+
+## MyTorrents: web hint while the web page is off (1.2.18.0)
+
+With the MyTorrents web page disabled the plugin sets `#MyTorrents.WebAddress` to `(turn it on: Configuration > Background)`. `MP-MyTorrents.xml` now hides the four web hint labels while the property contains `turn it on`, so the window no longer invites the user to open a page that is not running.
+
+Package 1.2.18.0 rebuilt with the replaced layout member; bytes otherwise identical to the previous package. Portable x64 verification: MyTorrents window opens on Apollo connected to the local Transmission fixture (1 torrent, download folder shown), 0 missing textures, 0 missing controls, 0 skin errors.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.18.0 - 27 December 2026
+
+- `MP-MyTorrents.xml`: the web hint labels (`On your phone, tablet`, `or laptop, open:`, `#MyTorrents.WebAddress`, `all the settings and more`) are hidden while the MyTorrents web page is switched off.
+- Package 1.2.18.0 rebuilt with the replaced layout member; MyTorrents window verified in the portable x64 client with the local fixture backend.
+
 ## 1.2.17.0 - 27 December 2026
 
 - `ShowTimesGUI.xml` and its three theme copies: the `#st_api_usage` label is hidden while the property is empty or `n/a`.
