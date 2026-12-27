@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.14.0 - 27 December 2026
+
+- `ClickfinderProgramGuideCategories.xml`: the `#CategorieGroup` label is only visible while the property has a value; the layout no longer prints the literal property name.
+- Package 1.2.14.0 rebuilt with the replaced layout member; Highlights window verified in the portable x64 client (0 log errors, 0 missing controls).
+
 ## 1.2.13.0 - 27 December 2026
 
 - `HTPCInfo.xml`, `HTPCInfoOverview.xml`, `HTPCInfoGauges.xml`, `HTPCInfoDetails.xml`: sensor rows whose properties are `n/a` and empty TV device, TV client and optical drive rows are hidden by `string.equals()` visibility conditions.

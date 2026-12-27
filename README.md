@@ -218,3 +218,9 @@ Package 1.2.12.0 rebuilt with the replaced layout member; bytes otherwise identi
 HTPCInfo reports every sensor property as `n/a` when the machine has no sensor source, and its Details section printed its three TV device, three TV client and two optical drive rows even when those properties were empty. `HTPCInfo.xml`, `HTPCInfoOverview.xml`, `HTPCInfoGauges.xml` and `HTPCInfoDetails.xml` now bind those rows to their properties with `string.equals()` visibility conditions, so unavailable sensor and device rows are not drawn.
 
 Package 1.2.13.0 rebuilt with the replaced layout members; bytes otherwise identical to the previous package. Portable x64 verification: HTPCInfo window 7972 opens on Apollo with real CPU, memory, drive and uptime values, 0 missing textures, 0 missing controls, 0 skin errors; no `n/a` sensor lines.
+
+## ClickfinderProgramGuide: empty category label (1.2.14.0)
+
+The categories layout printed the literal `#CategorieGroup` when the plugin had not set the property yet (Highlights and preview states). `ClickfinderProgramGuideCategories.xml` now shows the `#CategorieGroup` label only when the property has a value (`string.equals(#CategorieGroup)`).
+
+Package 1.2.14.0 rebuilt with the replaced layout member; bytes otherwise identical to the previous package. Portable x64 verification: ClickfinderProgramGuide Highlights window opens on Apollo with seeded highlights (HERMES_CPG_TIPP, HERMES_CPG_HIGHLIGHT), no unresolved property tokens, 0 missing textures, 0 missing controls, 0 skin errors.
