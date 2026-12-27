@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.12.0 - 27 December 2026
+
+- `MailTip.xml`: the five footer buttons are wider, so the localized labels (`Löschen/Papierkorb`, `Alle löschen`, `Anhänge speichern`, `Synchronisieren`) are no longer clipped.
+- Package 1.2.12.0 rebuilt with the replaced layout member; MailTip window 7970 verified in the portable x64 client (0 log errors, 0 missing controls, labels complete).
+
 ## 1.2.11.0 - 26 December 2026
 
 - `myEmulators.xml` uses the shipped `hbar1white.png`; the missing `music_logo.png` reference in `myLyrics.xml` (root and Darkness theme) is commented out.

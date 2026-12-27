@@ -206,3 +206,9 @@ The verification run logged missing textures for Apollo layouts that came from t
 * `MyVideoImporter.hiddenmenu.xml` needed the hidden menu textures (`hiddenmenu_tab.png`, `hiddenmenu_tab_up.png`, `semi_trans_back_hidden_menu.png`, `menu_bg.png`, `hiddenmenu_separator.png`); the five standard 1.39 textures are now part of the package.
 
 Package 1.2.11.0 rebuilt with the replaced layout members and the five added textures; all other bytes are identical to 1.2.10.0. Verification in the portable x64 client: MyEmulators, MyLyrics, MyFilms and MyVideoImporter windows open on Apollo with 0 missing textures, 0 missing controls and 0 skin errors.
+
+## MailTip footer buttons (1.2.12.0)
+
+The MailTip layout buttons were 180 px wide, so the localized labels (`Löschen/Papierkorb`, `Alle löschen`, `Anhänge speichern`, `Synchronisieren`) were clipped to about ten characters. The five footer buttons now use widths that fit their labels and keep their positions in the lower left row above the footer.
+
+Package 1.2.12.0 rebuilt with the replaced layout member; bytes otherwise identical to the previous package. Portable x64 verification: MailTip window 7970 opens on Apollo with 0 missing textures, 0 missing controls, 0 skin errors, and all five button labels render in full.
