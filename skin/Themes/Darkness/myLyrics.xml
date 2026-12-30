@@ -268,7 +268,7 @@
     <control>
       <type>label</type>
       <description>playing next label</description>
-      <id>20</id>
+      <id>0</id>
       <posX>1350</posX>
       <posY>700</posY>
       <label>4541</label>
