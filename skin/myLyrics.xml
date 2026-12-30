@@ -50,7 +50,7 @@
 	
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1680</posX>
       <posY>70</posY>
       <width>200</width>
@@ -64,7 +64,7 @@
 
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1680</posX>
       <posY>70</posY>
       <width>200</width>
@@ -294,7 +294,7 @@
     <!-- Album Image -->
     <control>
       <description>Artist Image Missing Art</description>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>1350</posX>
       <posY>207</posY>
@@ -1083,7 +1083,7 @@
 	
     <control>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>15</posX>
       <posY>960</posY>
       <width>160</width>
@@ -1096,7 +1096,7 @@
     </control>	
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>330</posX>
       <posY>990</posY>
       <width>150</width>
@@ -1108,7 +1108,7 @@
     </control>
     <control>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>215</posX>
       <posY>990</posY>
       <width>150</width>
@@ -1120,7 +1120,7 @@
     </control>	
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>330</posX>
       <posY>950</posY>
       <visible>Player.HasAudio+!Player.HasVideo</visible>
@@ -1131,7 +1131,7 @@
     </control>       
     <control>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>330</posX>
       <posY>910</posY>
       <visible>Player.HasAudio+!Player.HasVideo</visible>
@@ -1144,7 +1144,7 @@
     <control>
       <description>music logo when no thumb</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>135</posX>
       <posY>875</posY>
       <width>170</width>
@@ -1157,7 +1157,7 @@
     <control>
       <description>music logo when no thumb</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>135</posX>
       <posY>875</posY>
       <width>170</width>
@@ -1241,7 +1241,7 @@
     <control>
       <type>image</type>
       <description>Track Info Background</description>
-      <id>34</id>
+      <id>0</id>
       <posX>3345</posX>
       <posY>877</posY>
       <width>100</width>
@@ -1252,12 +1252,12 @@
     <control>
       <type>image</type>
       <description>nowplaying background</description>
-      <id>31</id>
+      <id>0</id>
       <posX>4329</posX>
       <posY>84</posY>
       <width>10</width>
       <height>10</height>
-      <texture>nowplaying_background.png</texture>      
+      texturenowplaying_background.pngnowplaying_background.png      
     </control>    
   </controls>
 </window>

@@ -30,7 +30,7 @@
 
       <height>1080</height>
 
-      <texture>BH Games.jpg</texture>
+      textureBH Games.jpgBH Games.jpg
 
       <colordiffuse>90ffffff</colordiffuse>
 
@@ -88,7 +88,7 @@
 
         <textcolorNoFocus>ff00bfff</textcolorNoFocus>
 
-        <font>Label</font>
+        <font>font12</font>
 
         <width>390</width>
 
@@ -134,7 +134,7 @@
 
         <textcolorNoFocus>ff00bfff</textcolorNoFocus>
 
-        <font>Label</font>
+        <font>font12</font>
 
         <width>390</width>
 
@@ -180,7 +180,7 @@
 
         <textcolorNoFocus>ff00bfff</textcolorNoFocus>
 
-        <font>Label</font>
+        <font>font12</font>
 
         <width>390</width>
 

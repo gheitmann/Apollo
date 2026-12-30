@@ -85,7 +85,7 @@
 	
 		<control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1680</posX>
       <posY>70</posY>
       <width>200</width>

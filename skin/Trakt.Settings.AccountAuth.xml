@@ -20,7 +20,7 @@
       <posY>94</posY>
       <align>left</align>
       <textcolor>FFFFFFFF</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
     </control>
@@ -47,7 +47,7 @@
       <width>975</width>
 	  <height>200</height>
       <label>#Trakt.Settings.Account.ScanQRCode</label>
-      <font>fontB12</font>
+      <font>font12</font>
       <visible>string.equals(#Trakt.Settings.Account.Authorise,true)</visible>
     </control>
 	<control>
@@ -58,7 +58,7 @@
       <posY>475</posY>
       <width>330</width>
       <height>330</height>
-      <texture>QRActivateUrl.png</texture>
+      textureQRActivateUrl.pngQRActivateUrl.png
 	  <visible>string.equals(#Trakt.Settings.Account.Authorise,true)</visible>
     </control>
 	<control>
@@ -69,7 +69,7 @@
       <posY>820</posY>
       <width>892</width>
       <label>#Trakt.Settings.Account.UserCode</label>
-      <font>fontB20</font>
+      <font>font18</font>
 	  <textcolor>00b7ff</textcolor>
       <visible>string.equals(#Trakt.Settings.Account.Authorise,true)</visible>
     </control>
@@ -82,7 +82,7 @@
       <width>975</width>
 	  <height>200</height>
       <label>#Trakt.Translation.ApplicationAuthWait.Label</label>
-      <font>fontB12</font>
+      <font>font12</font>
       <visible>string.equals(#Trakt.Settings.Account.Authorise,true)</visible>
     </control>
   </controls>

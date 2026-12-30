@@ -30,7 +30,7 @@
         <posX>560</posX>
         <posY>386</posY>
 	<width>820</width>
-        <font>font22</font>
+        <font>font18</font>
         <textcolor>ff393939</textcolor>
     </control>
 
@@ -69,7 +69,7 @@
       <posY>480</posY>
       <label>Dit is een label!!!</label>
       <textcolor>FF393939</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
     </control>
     <control>
       <description>subtext label</description>
@@ -79,7 +79,7 @@
       <posY>520</posY>
       <label>Dit is label 2</label>
       <textcolor>90393939</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
     </control>
     <control>
       <description>subtext label</description>
@@ -89,7 +89,7 @@
       <posY>560</posY>
       <label>Dit is label 3</label>
       <textcolor>90393939</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
     </control>
 
     <control>
@@ -111,7 +111,7 @@
       <posY>678</posY>
       <label>comment</label>
       <textcolor>FF393939</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
     </control>
 
 

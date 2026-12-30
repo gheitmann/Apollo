@@ -30,7 +30,7 @@
         <posX>560</posX>
         <posY>386</posY>
 	<width>820</width>
-        <font>font22</font>
+        <font>font18</font>
         <textcolor>ff393939</textcolor>
     </control>
 
@@ -58,7 +58,7 @@
 	<posY>460</posY> 
 	<width>170</width>
         <height>170</height>
-	<texture>hover_my videos.png</texture>
+	texturehover_my videos.pnghover_my videos.png
    </control>
 
     <control>
@@ -69,7 +69,7 @@
       <posY>480</posY>
       <label>Dit is een label!!!</label>
       <textcolor>FF393939</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
     </control>
     <control>
       <type>image</type>
@@ -90,7 +90,7 @@
       <posY>678</posY>
       <label>comment</label>
       <textcolor>FF393939</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
     </control>
 
     <control>

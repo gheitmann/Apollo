@@ -49,7 +49,7 @@
 		
     <!-- *** WARNING Message *** -->
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Warning Message</description>
       <type>label</type>
       <posX>138</posX>
