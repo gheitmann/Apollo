@@ -19,7 +19,7 @@
 	<control>
 	  <description>Current Category</description>
       <type>label</type>
-      <id>0</id>
+      <id>50</id>
       <posX>138</posX>
       <posY>48</posY>
       <align>left</align>
