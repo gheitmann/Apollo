@@ -14500,7 +14500,7 @@
   </Groups>
   <Sections>
     <Items>
-      <SectionItem Guid="2fa52c2a-c484-453f-ad05-66841bbe443e" Name="Welcome Screen" ConditionGroup="">
+      <SectionItem Guid="24a17a50-29b8-46a8-975d-2bf8bc0a869e" Name="Welcome Screen" ConditionGroup="" Condition="None">
         <Params>
           <Items>
             <SectionParam Name="Header text">
@@ -14534,7 +14534,7 @@ Click Next to continue or Cancel to exit Setup.</Value>
         <PanelName>Welcome Screen</PanelName>
         <WizardButtonsEnum>NextCancel</WizardButtonsEnum>
       </SectionItem>
-      <SectionItem Guid="a5e5a66a-c880-4c9b-bd51-b61902e18184" Name="Install Section" ConditionGroup="">
+      <SectionItem Guid="02b21c7b-21b6-4eb0-82d0-bf5204c5c5ce" Name="Install Section" ConditionGroup="" Condition="None">
         <Params>
           <Items>
             <SectionParam Name="Header Title">
@@ -14556,13 +14556,7 @@ Click Next to continue or Cancel to exit Setup.</Value>
         </Params>
         <Actions>
           <Items>
-            <ActionItem Name="InstallFiles" ActionType="InstallFiles" ConditionGroup="Apollo payload">
-              <Params>
-                <Items />
-              </Params>
-              <ExecuteLocation>AfterPanelShow</ExecuteLocation>
-            </ActionItem>
-            <ActionItem Name="ClearSkinCache" ActionType="ClearSkinCache" ConditionGroup="">
+            <ActionItem Name="InstallFiles" ActionType="InstallFiles" ConditionGroup="" Condition="None">
               <Params>
                 <Items />
               </Params>
@@ -14574,7 +14568,7 @@ Click Next to continue or Cancel to exit Setup.</Value>
         <PanelName>Install Section</PanelName>
         <WizardButtonsEnum>Next</WizardButtonsEnum>
       </SectionItem>
-      <SectionItem Guid="eb00db12-3cf5-4b3a-b53e-df35893ae6e3" Name="Setup Complete" ConditionGroup="">
+      <SectionItem Guid="2611e10f-778a-4ffe-9a5e-68dc332af56f" Name="Setup Complete" ConditionGroup="" Condition="None">
         <Params>
           <Items>
             <SectionParam Name="Header text">
@@ -14587,11 +14581,6 @@ Click Next to continue or Cancel to exit Setup.</Value>
               <ValueType>File</ValueType>
               <Description />
             </SectionParam>
-            <SectionParam Name="Show radio buttons">
-              <Value />
-              <ValueType>Bool</ValueType>
-              <Description>Use radiobutton in place of combobox</Description>
-            </SectionParam>
             <SectionParam Name="Header image">
               <Value />
               <ValueType>File</ValueType>
@@ -14600,8 +14589,7 @@ Click Next to continue or Cancel to exit Setup.</Value>
           </Items>
         </Params>
         <Actions>
-          <Items>
-            </Items>
+          <Items />
         </Actions>
         <IncludedGroups />
         <PanelName>Setup Complete</PanelName>

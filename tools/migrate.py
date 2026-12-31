@@ -89,10 +89,12 @@ group=ET.SubElement(groups,'GroupItem',{'Name':'Apollo payload'})
 for tag,value in [('ParentGroup',''),('DisplayName','Apollo skin and support plugin'),('DefaulChecked','true'),('Description','Original Apollo artwork and layouts, updated for MediaPortal x86.')]:ET.SubElement(group,tag).text=value
 items=ET.SubElement(ET.SubElement(group,'Files'),'Items');items.extend(entries)
 unique=package.find('UniqueFileList');unique.clear();ET.SubElement(unique,'Items').extend(copy.deepcopy(entries))
-for section in package.findall('./Sections/Items/SectionItem'):
- for action in list(section.findall('./Actions/Items/ActionItem')):
-  if action.get('ActionType')=='RunApplication':section.find('Actions/Items').remove(action)
-  elif action.get('ActionType')=='InstallFiles':action.set('ConditionGroup','Apollo payload')
+sections=ET.parse(ROOT/'tools/sections.xml').getroot()
+old_sections=package.find('Sections')
+if old_sections is not None:
+ index=list(package).index(old_sections)
+ package.remove(old_sections)
+ package.insert(index,sections)
 plugin_items=package.find('PluginDependencies/Items');plugin_items.clear()
 plugin_items.append(ET.parse(ROOT/'build/ApolloPlugin-dependency.xml').getroot())
 for d in package.findall('./Dependencies/Items/DependencyItem'):
